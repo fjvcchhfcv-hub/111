@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Vibe",
+    "slug": "vibe-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "vibe",
+    "platforms": ["ios", "android", "web"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.vibe",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Record videos and photos to share.",
+        "NSPhotoLibraryUsageDescription": "Choose photos and videos to share.",
+        "NSMicrophoneUsageDescription": "Record audio with your videos."
+      }
+    },
+    "android": {
+      "package": "com.example.vibe",
+      "usesCleartextTraffic": true
+    },
+    "web": { "bundler": "metro", "output": "single" },
+    "plugins": [
+      "expo-secure-store",
+      "expo-video",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose photos and videos to share.",
+          "cameraPermission": "Record videos and photos to share."
+        }
+      ]
+    ]
+  }
+}
